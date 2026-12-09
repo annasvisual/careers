@@ -768,6 +768,26 @@
     "Monzo:8098960": {
       "first_seen": "2026-12-08",
       "source": "Monzo"
+    },
+    "Monzo:8468515": {
+      "first_seen": "2026-12-09",
+      "source": "Monzo"
+    },
+    "Monzo:8468562": {
+      "first_seen": "2026-12-09",
+      "source": "Monzo"
+    },
+    "Monzo:8468621": {
+      "first_seen": "2026-12-09",
+      "source": "Monzo"
+    },
+    "Monzo:8468465": {
+      "first_seen": "2026-12-09",
+      "source": "Monzo"
+    },
+    "Monzo:8463866": {
+      "first_seen": "2026-12-09",
+      "source": "Monzo"
     }
   },
   "days": [
@@ -780,7 +800,7 @@
         "NatWest": "Career listing returned HTTP 403"
       },
       "baseline_sources": [],
-      "checked_at": "2026-12-09T04:40:19.815465+00:00"
+      "checked_at": "2026-12-09T23:03:59.149604+00:00"
     },
     {
       "date": "2026-12-08",
@@ -1095,7 +1115,7 @@
       "checked_at": "2026-11-11T21:06:26.336757+00:00"
     }
   ],
-  "last_checked": "2026-12-09T04:40:19.815465+00:00",
+  "last_checked": "2026-12-09T23:03:59.149604+00:00",
   "initialized_sources": [
     "Monzo",
     "Triodos",
@@ -1103,7 +1123,7 @@
   ],
   "current": {
     "Monzo": {
-      "checked_at": "2026-12-09T04:40:19.815465+00:00",
+      "checked_at": "2026-12-09T23:03:59.149604+00:00",
       "jobs": [
         {
           "source": "Monzo",
@@ -1116,11 +1136,11 @@
       ]
     },
     "Triodos": {
-      "checked_at": "2026-12-09T04:40:19.815465+00:00",
+      "checked_at": "2026-12-09T23:03:59.149604+00:00",
       "jobs": []
     },
     "Starling": {
-      "checked_at": "2026-12-09T04:40:19.815465+00:00",
+      "checked_at": "2026-12-09T23:03:59.149604+00:00",
       "jobs": []
     }
   }
