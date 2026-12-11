@@ -800,9 +800,24 @@
     "Starling:/j/5384BA469B": {
       "first_seen": "2026-12-10",
       "source": "Starling"
+    },
+    "Monzo:8472994": {
+      "first_seen": "2026-12-11",
+      "source": "Monzo"
     }
   },
   "days": [
+    {
+      "date": "2026-12-11",
+      "jobs": [],
+      "errors": {
+        "Lloyds": "Locator.wait_for: Timeout 45000ms exceeded.\nCall log:\n  - waiting for locator(\"a[href*=\\\"workday-job.\\\"]\").first\n",
+        "Nationwide": "No readable vacancy cards",
+        "NatWest": "Career listing returned HTTP 403"
+      },
+      "baseline_sources": [],
+      "checked_at": "2026-12-11T09:59:38.977520+00:00"
+    },
     {
       "date": "2026-12-10",
       "jobs": [],
@@ -1138,7 +1153,7 @@
       "checked_at": "2026-11-11T21:06:26.336757+00:00"
     }
   ],
-  "last_checked": "2026-12-10T16:21:15.340812+00:00",
+  "last_checked": "2026-12-11T09:59:38.977520+00:00",
   "initialized_sources": [
     "Monzo",
     "Triodos",
@@ -1146,7 +1161,7 @@
   ],
   "current": {
     "Monzo": {
-      "checked_at": "2026-12-10T16:21:15.340812+00:00",
+      "checked_at": "2026-12-11T09:59:38.977520+00:00",
       "jobs": [
         {
           "source": "Monzo",
@@ -1159,11 +1174,11 @@
       ]
     },
     "Triodos": {
-      "checked_at": "2026-12-10T16:21:15.340812+00:00",
+      "checked_at": "2026-12-11T09:59:38.977520+00:00",
       "jobs": []
     },
     "Starling": {
-      "checked_at": "2026-12-10T16:21:15.340812+00:00",
+      "checked_at": "2026-12-11T09:59:38.977520+00:00",
       "jobs": []
     }
   }
