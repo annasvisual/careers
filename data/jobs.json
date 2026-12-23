@@ -920,9 +920,24 @@
     "Starling:/j/C1CF629B47": {
       "first_seen": "2026-12-22",
       "source": "Starling"
+    },
+    "Triodos:/job/Operations-Co-worker%2C-Part-time-22_5-hours-per-week%2C-FTC-until-August-2027/1027-en_US": {
+      "first_seen": "2026-12-23",
+      "source": "Triodos"
     }
   },
   "days": [
+    {
+      "date": "2026-12-23",
+      "jobs": [],
+      "errors": {
+        "Lloyds": "Locator.wait_for: Timeout 45000ms exceeded.\nCall log:\n  - waiting for locator(\"a[href*=\\\"workday-job.\\\"]\").first\n",
+        "Nationwide": "No readable vacancy cards",
+        "NatWest": "Career listing returned HTTP 403"
+      },
+      "baseline_sources": [],
+      "checked_at": "2026-12-23T08:17:26.101525+00:00"
+    },
     {
       "date": "2026-12-22",
       "jobs": [],
@@ -1390,7 +1405,7 @@
       "checked_at": "2026-11-11T21:06:26.336757+00:00"
     }
   ],
-  "last_checked": "2026-12-22T20:12:06.633987+00:00",
+  "last_checked": "2026-12-23T08:17:26.101525+00:00",
   "initialized_sources": [
     "Monzo",
     "Triodos",
@@ -1398,7 +1413,7 @@
   ],
   "current": {
     "Monzo": {
-      "checked_at": "2026-12-22T20:12:06.633987+00:00",
+      "checked_at": "2026-12-23T08:17:26.101525+00:00",
       "jobs": [
         {
           "source": "Monzo",
@@ -1411,11 +1426,11 @@
       ]
     },
     "Triodos": {
-      "checked_at": "2026-12-22T20:12:06.633987+00:00",
+      "checked_at": "2026-12-23T08:17:26.101525+00:00",
       "jobs": []
     },
     "Starling": {
-      "checked_at": "2026-12-22T20:12:06.633987+00:00",
+      "checked_at": "2026-12-23T08:17:26.101525+00:00",
       "jobs": []
     }
   }
